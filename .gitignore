@@ -1,0 +1,37 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build outputs
+dist
+dist-ssr
+build
+.vite
+coverage
+
+# Environment & sensitive files
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# Certificates & private keys
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+
+# Local databases & dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
